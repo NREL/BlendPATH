@@ -33,7 +33,7 @@ dependencies = [
     "xlsxwriter",
     "openpyxl",
     "pandas",
-    "ProFAST",
+    "ProFAST==1.0.6",
     "python_calamine"
 ]
 
